@@ -1,0 +1,7 @@
+{
+  "name": "WealthTrack Pro",
+  "description": "A comprehensive personal finance management dashboard featuring SIP, Stock Market, Passive Income, Precious Metals, and Insurance tracking with AI-powered insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
